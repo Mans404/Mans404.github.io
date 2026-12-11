@@ -340,36 +340,72 @@
         </div>
 
         <div class="projects-grid">
-            <div class="project-card scroll-animate">
+                        <div class="project-card scroll-animate">
                 <div class="project-header">
                     <h3 class="project-title">VectorChat RAG App</h3>
                     <p class="project-category">AI Engineering</p>
                 </div>
                 <div class="project-content">
                     <p class="project-description">
-                        Full-stack RAG system with FastAPI, Postgresql, and PGvector that ingests documents, generates embeddings, and
-                        enables intelligent semantic search powered by LLMs. Multi-provider support (OpenAI/Cohere) with real-time indexing
-                        and context-aware question answering.
+                        RAG system with FastAPI, PostgreSQL/pgvector and Qdrant that ingests TXT, PDF and Markdown, splits Markdown
+                        by heading before embedding, and answers from retrieved context with OpenAI or Cohere. Hybrid retrieval adds
+                        a BM25 keyword pass behind a gate, tuned with a 0.42 cosine threshold and hit@k/MRR evals. JWT auth with
+                        per-user project access, a React workspace UI in Arabic and English, and Docker Compose with Prometheus and Grafana.
                     </p>
                     <div class="project-tech">
                         <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Postgres</span>
+                        <span class="tech-tag">FastAPI</span>
+                        <span class="tech-tag">PostgreSQL</span>
                         <span class="tech-tag">PGvector</span>
-                        <span class="tech-tag">Async</span>
                         <span class="tech-tag">Qdrant</span>
-                        <span class="tech-tag">LLM Factory</span>
+                        <span class="tech-tag">SQLAlchemy</span>
+                        <span class="tech-tag">Alembic</span>
                         <span class="tech-tag">OpenAI</span>
                         <span class="tech-tag">Cohere</span>
-                        <span class="tech-tag">Alembic</span>
-                        <span class="tech-tag">SQLALchemy</span>
+                        <span class="tech-tag">Hybrid Search (BM25)</span>
+                        <span class="tech-tag">JWT Auth</span>
+                        <span class="tech-tag">React</span>
                         <span class="tech-tag">Docker Compose</span>
-                      
                     </div>
                     <a href="https://github.com/Mans404/VectorChat" target="_blank" class="project-link">
                         View Project <i class="fas fa-arrow-right"></i>
                     </a>
                 </div>
             </div>
+
+            <div class="project-card scroll-animate">
+                <div class="project-header">
+                    <h3 class="project-title">AI Content Generation Agent</h3>
+                    <p class="project-category">AI Engineering</p>
+                </div>
+                <div class="project-content">
+                    <p class="project-description">
+                        FastAPI backend that turns a doctor's profile into healthcare social content: post ideas, captions, design
+                        prompts and images. LangChain agents call OpenRouter for text and Gemini for images, and a planner checks new
+                        ideas against earlier ones so posts do not repeat. Posts go to a Telegram review step, and only an approved
+                        one publishes to a Facebook page, behind flags that are off by default. Ships with a React studio in Arabic
+                        and English, two workers and 63 offline tests.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">FastAPI</span>
+                        <span class="tech-tag">LangChain</span>
+                        <span class="tech-tag">OpenRouter</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">Supabase</span>
+                        <span class="tech-tag">SQLAlchemy</span>
+                        <span class="tech-tag">Alembic</span>
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">TypeScript</span>
+                        <span class="tech-tag">Telegram Bot API</span>
+                        <span class="tech-tag">Facebook Graph API</span>
+                    </div>
+                    <a href="https://github.com/Mans404/AI_Content_Generation_Agent" target="_blank" class="project-link">
+                        View Project <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
 
             
             <div class="project-card scroll-animate">
